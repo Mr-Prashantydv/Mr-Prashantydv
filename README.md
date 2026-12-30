@@ -2,7 +2,7 @@
 
 **AI Forward Deployed Engineer | AI Engineer**
 
-I work where a team's everyday work meets AI. I start with the people doing the job, find the step that takes their hours, and build an agent that takes it over. Then I stay with it until it runs in production.
+I build AI solutions around slow, manual work. I find the problem, build the agents that solve it, and put a simple interface around them.
 
 ## How I work
 
@@ -11,28 +11,34 @@ I work where a team's everyday work meets AI. I start with the people doing the 
 - **Prove it works:** I measure with evals and tests, and by the hours the team gets back.
 - **Reduce human-in-the-loop work:** people keep the decisions, and the agent takes the repetition.
 
-## Public projects
+## Work
+
+At Jevika & Joy's World I cut the content team's workload by about 60 percent with two AI tools: the team's first storyboard app and Parentology Studio.
+
+- **[Parentology Studio](https://github.com/Mr-Prashantydv/parentology-studio):** An AI video studio where three AI agents turn one script into a finished reel, with approval before every paid step. Code checks each agent's output before the next step and scans every finished reel for black frames and silent audio. Built in Python, Flask, React and Remotion. The code is public.
+- **World Studio:** A storyboard studio that stages each shot of a script in 3D, so the image AI is given the exact camera, set and poses. An LLM plans the set, poses and lighting as plain data, never as code: the server checks every value and saves nothing until the director approves. Built in Python, Flask, three.js and SQL. The code is private company work.
+- **SEO Agent:** A cloud-deployed AI agent for BotFit's local search in Gurgaon. It tracked competitors, published guides within strict brand guidelines and drafted Google Business Profile updates for approval.
+- **Live websites:** [jevikajoy.com](https://jevikajoy.com) and [botfit.in](https://botfit.in). A children's story platform with games, live speech-to-text and AI story feedback, and an events venue site with an instant price estimate and enquiry flow.
+
+**Start here:** [parentology-studio](https://github.com/Mr-Prashantydv/parentology-studio) has the full code, a short demo video and setup steps.
+
+## More public code
 
 | Repository | Engineering focus |
 | --- | --- |
-| [worldbible-rag](https://github.com/Mr-Prashantydv/worldbible-rag) | Python, FastAPI, BM25 + vector retrieval, reciprocal rank fusion, citation-ID validation and reproducible retrieval evaluations (hit@k and MRR). |
 | [hostinger-wordpress-mcp](https://github.com/Mr-Prashantydv/hostinger-wordpress-mcp) | MCP integrations, authenticated APIs, deployment tooling and per-site verification. |
 | [reactoria](https://github.com/Mr-Prashantydv/reactoria) | Interactive React learning environment with 117 quests, a sandbox and automated objective checks. |
 | [js-journey](https://github.com/Mr-Prashantydv/js-journey) | Browser-based JavaScript course with an editor, graded challenges and local progress persistence. |
 
-**Start here:** [worldbible-rag](https://github.com/Mr-Prashantydv/worldbible-rag) includes a public sample corpus, setup instructions and evaluation results, so you can explore the retrieval system without access to company data.
+## Certification
 
-## Selected work (code is private)
-
-World Studio and the Parentology Video Agent cut the content team's workload at Jevika & Joy's World by about 60 percent.
-
-- **SEO Agent:** An always-on, cloud-deployed AI agent for BotFit's local SEO in Gurgaon. It monitors competitors, plans how to outrank them, manages the Google Business Profile and writes blogs within strict brand guidelines.
-- **World Studio:** A multimodal AI pipeline that reads a script, breaks it into scenes, and generates images and then video that stay consistent with the brand's characters and world.
-- **Parentology Video Agent:** A multi-tool AI application connected to the team's social app. From one script it finds or generates relevant B-roll, creates a lifelike avatar video and edits it into a complete, engaging video.
+Building Agentic AI Applications with LLMs, NVIDIA Deep Learning Institute (course certificate)
 
 ## Skills
 
-Python, JavaScript, React, agentic AI, generative AI, LLMs, RAG, evals, Google ADK, Google Cloud, system design, SQL, APIs, Git, AI security
+- **AI and engineering:** prompt engineering, LLMs, agentic AI, RAG, evals, generative AI, LangChain, LangGraph, Google ADK, AI security, AI system design
+- **Languages and frameworks:** Python, JavaScript, TypeScript, React, Next.js, SQL
+- **Cloud and tools:** APIs, Google Cloud, Firestore, Git
 
 ## Contact
 
